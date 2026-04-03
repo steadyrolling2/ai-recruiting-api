@@ -1,0 +1,42 @@
+### Health
+GET http://127.0.0.1:8000/health
+
+### Parse resume
+POST http://127.0.0.1:8000/api/v1/parse-resume
+Content-Type: application/json
+
+{
+  "resume_text": "Chris Thornton\nSenior Technical Recruiter\nEmail: chris@example.com\nSkills: sourcing, stakeholder management, recruiting, Greenhouse, Workday"
+}
+
+### Score resume
+POST http://127.0.0.1:8000/api/v1/score-resume
+Content-Type: application/json
+
+{
+  "resume_text": "Senior recruiter with experience in sourcing, stakeholder management, ATS, and technical recruiting.",
+  "job_description": "Seeking a recruiter with technical recruiting experience, stakeholder management, ATS knowledge, sourcing skills, and full-cycle recruiting expertise."
+}
+
+### Generate outreach
+POST http://127.0.0.1:8000/api/v1/generate-outreach
+Content-Type: application/json
+
+{
+  "candidate_name": "Taylor",
+  "recruiter_name": "Chris",
+  "company_name": "TalentOps AI",
+  "role_title": "Senior Recruiter",
+  "candidate_background": "technical recruiting, stakeholder management, and sourcing",
+  "tone": "professional"
+}
+
+### Rewrite email
+POST http://127.0.0.1:8000/api/v1/rewrite-email
+Content-Type: application/json
+
+{
+  "email_text": "hey just checking if you saw my last message and if you want to talk sometime this week",
+  "goal": "Make it sound polished and recruiter-friendly.",
+  "tone": "professional"
+}
